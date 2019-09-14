@@ -1,13 +1,33 @@
 # CKBuilder and A11yFirst
 
-## Instructions for Using CKBuilder to add the A11yfirst plugins to CKEditor
+## Instructions for adding the A11yfirst plugins to CKEditor
 
 ### Recommended preset configuration
 
-To use the CKEditor Builder tool, start by selecting the Standard preset.
-Then add and remove plugins as specified in the two steps listed below.
+The following steps outline how to use CKBuilder to produce a recommended
+plugins configuration based on the A11yFirst distribution builds.
 
-#### Step 1. Add the following 12 plugins:
+There are other mixes of plugins that you may prefer. However, the configuration
+outlined below is a middle ground config that starts with the Standard preset,
+and then adds the five A11yFirst plugins along with some additional standard
+plugins that we have found to be a good fit.
+
+**Important Note:** Regardless of what mix of plugins you choose, please keep
+in mind that four of the five A11yFirst plugins are replacements for standard
+plugins. It is important that those standard plugins are removed from the build,
+as outlined in the following table.
+
+| A11yFirst Plugin  | Replaces Standard Plugin |
+|-------------------|--------------------------|
+| `a11yheading`     | `format`                 |
+| `a11ystylescombo` | `stylescombo`            |
+| `a11ylink`        | `link`                   |
+| `a11yimage`       | `image2` or `image`      |
+| `a11yfirsthelp`   | none                     |
+
+#### Step 1. Choose the Standard preset
+
+#### Step 2. Add the following 12 plugins:
 
 1. A11yFirst Character Style      (a11ystylescombo)
 1. A11yFirst Heading / Paragraph  (a11yheading)
