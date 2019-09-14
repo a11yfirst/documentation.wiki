@@ -6,6 +6,11 @@ using the Builder tool, as described in the
 [Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder)
 page.
 
+**Important Note:** As explained in the
+[Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder)
+instructions, it is important that the standard plugins that are replaced by the
+A11yFirst plugins are removed from the configuration.
+
 ```
 CKEDITOR.editorConfig = function ( config ) {
   config.height = 480;
