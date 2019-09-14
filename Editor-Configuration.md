@@ -10,6 +10,13 @@ The latest version of [`config.js`](https://github.com/a11yfirst/distribution/bl
 can also be found in the `custom` folder of the
 A11yFirst [distribution](https://github.com/a11yfirst/distribution) repository.
 
+### About the recommended toolbar configuration
+
+The A11yFirst suite of plugins are designed to work together to support
+accessible authoring, and we encourage people to use them in the same toolbar.
+A demonstation of the [recommended toolbar configuration](https://go.illinois.edu/a11yfirst-config)
+that is specified below is available on the [A11yFirst Demo](https://go.illinois.edu/a11yfirst) page.
+
 **Important Note:** As explained in
 [Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder),
 it is important that the standard plugins that are replaced by the A11yFirst plugins,
