@@ -5,7 +5,7 @@ CKEditor build that includes the A11yFirst plugins. The mix of plugins that
 are added and removed is based on the A11yFirst distribution builds.
 
 There are other mixes of plugins that you may prefer. However, the configuration
-outlined below is a middle ground config that starts with the Standard preset,
+outlined below represents a middle ground that starts with the Standard preset,
 and then adds the five A11yFirst plugins along with some additional standard
 plugins that we have found to be a good fit.
 
