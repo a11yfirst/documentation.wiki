@@ -14,28 +14,7 @@ plugins that we have found to be a good fit.
 
 #### Step 1. Choose the Standard preset
 
-#### Step 2. Remove the following 4 plugins (Important!)
-
-| Plugin Name         | Code Name        |
-|---------------------|------------------|
-| Format              | `format`         |
-| Image               | `image`          |
-| Link                | `link`           |
-| Styles Combo        | `stylescombo`    |
-
-#### Step 3. Optionally remove the following 7 plugins:
-
-| Plugin Name         | Code Name        |
-|---------------------|------------------|
-| File Browser        | `filebrowser`    |
-| Floating Space      | `floatingspace`  |
-| Horizontal Rule     | `horizontalrule` |
-| Maximize            | `maximize`       |
-| SpellCheckAsYouType | `scayt`          |
-| Upload Image        | `uploadimage`    |
-| WebSpellChecker     | `wsc`            |
-
-#### Step 4. Add the following 5 plugins:
+#### Step 2. Add the following 5 plugins
 
 | Plugin Name                   | Code Name         |
 |-------------------------------|-------------------|
@@ -45,7 +24,16 @@ plugins that we have found to be a good fit.
 | A11yFirst Image               | `a11yimage`       |
 | A11yFirst Link                | `a11ylink`        |
 
-#### Step 5. Optionally add the following 7 plugins:
+#### Step 3. Remove the following 4 plugins (Important!)
+
+| Plugin Name         | Code Name        |
+|---------------------|------------------|
+| Format              | `format`         |
+| Image               | `image`          |
+| Link                | `link`           |
+| Styles Combo        | `stylescombo`    |
+
+#### Step 4. Optionally add the following 7 plugins
 
 | Plugin Name           | Code Name         |
 |-----------------------|-------------------|
@@ -56,6 +44,18 @@ plugins that we have found to be a good fit.
 | Language              | `language`        |
 | List Style            | `liststyle`       |
 | Show Blocks           | `showblocks`      |
+
+#### Step 5. Optionally remove the following 7 plugins
+
+| Plugin Name         | Code Name        |
+|---------------------|------------------|
+| File Browser        | `filebrowser`    |
+| Floating Space      | `floatingspace`  |
+| Horizontal Rule     | `horizontalrule` |
+| Maximize            | `maximize`       |
+| SpellCheckAsYouType | `scayt`          |
+| Upload Image        | `uploadimage`    |
+| WebSpellChecker     | `wsc`            |
 
 **Important Note:** Regardless of what mix of plugins you choose, please keep
 in mind that four of the five A11yFirst plugins are replacements for standard
