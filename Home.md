@@ -1,4 +1,4 @@
-Welcome to the A11yFirst Documentation wiki!
+Welcome to the A11yFirst Documentation Wiki!
 
 Contents:
 
