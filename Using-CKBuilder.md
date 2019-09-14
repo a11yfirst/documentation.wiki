@@ -13,13 +13,13 @@ in mind that four of the five A11yFirst plugins are replacements for standard
 plugins. It is important that those standard plugins are removed from the build,
 as outlined in the following table.
 
-| A11yFirst Plugin  | Replaces Standard Plugin |
-|-------------------|--------------------------|
-| `a11yheading`     | `format`                 |
-| `a11ystylescombo` | `stylescombo`            |
-| `a11ylink`        | `link`                   |
-| `a11yimage`       | `image2` or `image`      |
-| `a11yfirsthelp`   | none                     |
+| A11yFirst Plugin  | Replaces Standard Plugin       |
+|-------------------|--------------------------------|
+| `a11yheading`     | `format`                       |
+| `a11ystylescombo` | `stylescombo`                  |
+| `a11ylink`        | `link`                         |
+| `a11yimage`       | `image`, `image2`, `easyimage` |
+| `a11yfirsthelp`   | none                           |
 
 ## CKBuilder step-by-step instructions
 
