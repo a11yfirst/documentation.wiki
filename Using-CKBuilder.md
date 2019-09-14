@@ -1,7 +1,5 @@
 ## Instructions for adding the A11yfirst plugins to CKEditor
 
-### Recommended preset configuration
-
 The following steps outline how to use CKBuilder to produce a recommended
 plugins configuration based on the A11yFirst distribution builds.
 
@@ -22,6 +20,8 @@ as outlined in the following table.
 | `a11ylink`        | `link`                   |
 | `a11yimage`       | `image2` or `image`      |
 | `a11yfirsthelp`   | none                     |
+
+### CKBuilder Instructions
 
 #### Step 1. Choose the Standard preset
 
