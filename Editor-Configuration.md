@@ -109,7 +109,6 @@ CKEDITOR.editorConfig = function ( config ) {
     { name: 'misc1',          items: [ 'Image', 'Table' ] },
     { name: 'showblocks',     items: [ 'ShowBlocks' ] },
     { name: 'help',           items: [ 'A11yFirstHelp' ] },
-//  { name: 'mode',           items: [ 'Source' ] },
     '/',
     { name: 'undoredo',       items: [ 'Undo', 'Redo' ] },
     { name: 'clipboard',      items: [ 'Cut', 'Copy', 'Paste', 'PasteFromWord' ] },
