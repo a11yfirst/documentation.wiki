@@ -8,7 +8,7 @@ page.
 
 The latest version of [`config.js`](https://github.com/a11yfirst/distribution/blob/master/custom/config.js)
 can also be found in the `custom` folder of the
-[A11yFirst distribution repository](https://github.com/a11yfirst/distribution).
+A11yFirst [distribution](https://github.com/a11yfirst/distribution) repository.
 
 **Important Note:** As explained in
 [Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder),
