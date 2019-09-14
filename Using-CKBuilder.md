@@ -77,6 +77,6 @@ We recommend using the default skin: `moono-lisa`
 ### Step 8. Configure the editor
 
 We have provided a sample `config.js` file that we use in A11yFirst
-pre-build distributions. Please see the
+pre-built distributions. Please see the
 [Editor Configuration](https://github.com/a11yfirst/documentation/wiki/Editor-Configuration)
 page.
