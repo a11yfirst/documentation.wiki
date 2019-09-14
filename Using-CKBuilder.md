@@ -21,11 +21,11 @@ as outlined in the following table.
 | `a11yimage`       | `image2` or `image`      |
 | `a11yfirsthelp`   | none                     |
 
-### CKBuilder step-by-step instructions
+## CKBuilder step-by-step instructions
 
-#### Step 1. Choose the Standard preset
+### Step 1. Choose the Standard preset
 
-#### Step 2. Add the following 5 plugins
+### Step 2. Add the following 5 plugins
 
 | Plugin Name                   | Code Name         |
 |-------------------------------|-------------------|
@@ -35,7 +35,7 @@ as outlined in the following table.
 | A11yFirst Image               | `a11yimage`       |
 | A11yFirst Link                | `a11ylink`        |
 
-#### Step 3. Remove the following 4 plugins — Important!
+### Step 3. Remove the following 4 plugins — Important!
 
 | Plugin Name         | Code Name        |
 |---------------------|------------------|
@@ -44,7 +44,7 @@ as outlined in the following table.
 | Link                | `link`           |
 | Styles Combo        | `stylescombo`    |
 
-#### Step 4. Optionally add the following 7 plugins
+### Step 4. Optionally add the following 7 plugins
 
 | Plugin Name           | Code Name         |
 |-----------------------|-------------------|
@@ -56,7 +56,7 @@ as outlined in the following table.
 | List Style            | `liststyle`       |
 | Show Blocks           | `showblocks`      |
 
-#### Step 5. Optionally remove the following 7 plugins
+### Step 5. Optionally remove the following 7 plugins
 
 | Plugin Name         | Code Name        |
 |---------------------|------------------|
@@ -68,13 +68,13 @@ as outlined in the following table.
 | Upload Image        | `uploadimage`    |
 | WebSpellChecker     | `wsc`            |
 
-#### Step 6. Finalize by choosing skin and language
+### Step 6. Finalize by choosing skin and language
 
 We recommend using the default skin: `moono-lisa`
 
-#### Step 7. Download the build
+### Step 7. Download the build
 
-#### Step 8. Configure the editor
+### Step 8. Configure the editor
 
 We have provided a sample `config.js` file that we use in A11yFirst
 pre-build distributions. Please see the
