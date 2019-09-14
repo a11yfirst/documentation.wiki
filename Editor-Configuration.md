@@ -1,15 +1,16 @@
 ## Recommended A11yFirst Configuration
 
-The following is the contents of the `config.js` file that is used in
-the A11yFirst distribution releases. It is based on a build of CKEditor
-using the Builder tool, as described in the
+Below is a listing of the contents of the `config.js` file that is used in
+the A11yFirst distribution releases. It is based on a build of CKEditor using
+the Builder tool, as described in the
 [Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder)
 page.
 
-**Important Note:** As explained in the
-[Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder)
-instructions, it is important that the standard plugins that are replaced by the
-A11yFirst plugins are removed from the configuration.
+**Important Note:** As explained in
+[Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder),
+it is important that the standard plugins that are replaced by the A11yFirst plugins,
+namely `format`, `image` or `image2` or `easyimage`, `link` and `stylescombo`, are
+removed from the configuration to avoid potential configuration conflicts.
 
 ```
 CKEDITOR.editorConfig = function ( config ) {
