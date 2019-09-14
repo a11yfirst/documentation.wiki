@@ -1,5 +1,3 @@
-# CKBuilder and A11yFirst
-
 ## Instructions for adding the A11yfirst plugins to CKEditor
 
 ### Recommended preset configuration
