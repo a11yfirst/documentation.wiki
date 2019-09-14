@@ -7,9 +7,9 @@ the Builder tool, as described in the
 page, and includes example configuration options for the A11yFirst Heading / Paragraph
 (`a11yheading`) and Character Style (`a11ystylescombo`) plugins.
 
-The latest version of [`config.js`](https://github.com/a11yfirst/distribution/blob/master/custom/config.js)
-can also be found in the `custom` folder of the
-A11yFirst [distribution](https://github.com/a11yfirst/distribution) repository.
+The [`config.js`](https://github.com/a11yfirst/distribution/blob/master/custom/config.js)
+file can also be found in the `custom` folder of the A11yFirst
+[distribution](https://github.com/a11yfirst/distribution) repository.
 
 ### About the recommended toolbar configuration
 
