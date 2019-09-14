@@ -1,4 +1,4 @@
-## Instructions for adding the A11yfirst plugins to CKEditor
+## Instructions for adding A11yfirst plugins to CKEditor
 
 The following steps outline how to use CKBuilder to produce a recommended
 plugins configuration based on the A11yFirst distribution builds.
@@ -21,7 +21,7 @@ as outlined in the following table.
 | `a11yimage`       | `image2` or `image`      |
 | `a11yfirsthelp`   | none                     |
 
-### CKBuilder Instructions
+### CKBuilder step-by-step instructions
 
 #### Step 1. Choose the Standard preset
 
@@ -35,7 +35,7 @@ as outlined in the following table.
 | A11yFirst Image               | `a11yimage`       |
 | A11yFirst Link                | `a11ylink`        |
 
-#### Step 3. Remove the following 4 plugins (Important!)
+#### Step 3. Remove the following 4 plugins — Important!
 
 | Plugin Name         | Code Name        |
 |---------------------|------------------|
@@ -67,3 +67,16 @@ as outlined in the following table.
 | SpellCheckAsYouType | `scayt`          |
 | Upload Image        | `uploadimage`    |
 | WebSpellChecker     | `wsc`            |
+
+#### Step 6. Finalize by choosing skin and language
+
+We recommend using the default skin: `moono-lisa`
+
+#### Step 7. Download the build
+
+#### Step 8. Configure the editor
+
+We have provided a sample `config.js` file that we use in A11yFirst
+pre-build distributions. Please see the
+[Editor Configuration](https://github.com/a11yfirst/documentation/wiki/Editor-Configuration)
+page.
