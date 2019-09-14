@@ -14,8 +14,8 @@ A11yFirst [distribution](https://github.com/a11yfirst/distribution) repository.
 
 The A11yFirst suite of plugins are designed to work together to support
 accessible authoring, and we encourage people to use them in the same toolbar.
-A demonstation of the [recommended toolbar configuration](https://go.illinois.edu/a11yfirst-config)
-that is specified below is available on the [A11yFirst Demo](https://go.illinois.edu/a11yfirst) page.
+A demonstation of the recommended toolbar configuration that is specified below
+is available on the [A11yFirst Demo](https://go.illinois.edu/a11yfirst) page.
 
 **Important Note:** As explained in
 [Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder),
