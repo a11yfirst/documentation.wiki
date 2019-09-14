@@ -1,4 +1,9 @@
-# Recommended A11yFirst Configuration Options
+## Recommended A11yFirst Configuration
+
+The following is the contents of the `config.js` file that is used in
+the A11yFirst distribution releases. It is based on a build of CKEditor
+using the Builder tool, as described in
+
 ```
 CKEDITOR.editorConfig = function ( config ) {
   config.height = 480;
