@@ -16,38 +16,46 @@ plugins that we have found to be a good fit.
 
 #### Step 2. Remove the following 4 plugins (Important!)
 
-1. Format                 (`format`)
-1. Image                  (`image`)
-1. Link                   (`link`)
-1. Styles Combo           (`stylescombo`)
+| Plugin Name         | Code Name        |
+|---------------------|------------------|
+| Format              | `format`         |
+| Image               | `image`          |
+| Link                | `link`           |
+| Styles Combo        | `stylescombo`    |
 
 #### Step 3. Optionally remove the following 7 plugins:
 
-1. File Browser           (`filebrowser`)
-1. Floating Space         (`floatingspace`)
-1. Horizontal Rule        (`horizontalrule`)
-1. Maximize               (`maximize`)
-1. SpellCheckAsYouType    (`scayt`)
-1. Upload Image           (`uploadimage`)
-1. WebSpellChecker        (`wsc`)
+| Plugin Name         | Code Name        |
+|---------------------|------------------|
+| File Browser        | `filebrowser`    |
+| Floating Space      | `floatingspace`  |
+| Horizontal Rule     | `horizontalrule` |
+| Maximize            | `maximize`       |
+| SpellCheckAsYouType | `scayt`          |
+| Upload Image        | `uploadimage`    |
+| WebSpellChecker     | `wsc`            |
 
 #### Step 4. Add the following 5 plugins:
 
-1. A11yFirst Character Style      (a11ystylescombo)
-1. A11yFirst Heading / Paragraph  (a11yheading)
-1. A11yFirst Help                 (a11yfirsthelp)
-1. A11yFirst Image                (a11yimage)
-1. A11yFirst Link                 (a11ylink)
+| Plugin Name                   | Code Name         |
+|-------------------------------|-------------------|
+| A11yFirst Character Style     | `a11ystylescombo` |
+| A11yFirst Heading / Paragraph | `a11yheading`     |
+| A11yFirst Help                | `a11yfirsthelp`   |
+| A11yFirst Image               | `a11yimage`       |
+| A11yFirst Link                | `a11ylink`        |
 
 #### Step 5. Optionally add the following 7 plugins:
 
-1. Accessibility Checker          (a11ychecker)
-1. Code Snippet                   (codesnippet)
-1. Find / Replace                 (find)
-1. Justify                        (justify)
-1. Language                       (language)
-1. List Style                     (liststyle)
-1. Show Blocks                    (showblocks)
+| Plugin Name           | Code Name         |
+|-----------------------|-------------------|
+| Accessibility Checker | `a11ychecker`     |
+| Code Snippet          | `codesnippet`     |
+| Find / Replace        | `find`            |
+| Justify               | `justify`         |
+| Language              | `language`        |
+| List Style            | `liststyle`       |
+| Show Blocks           | `showblocks`      |
 
 **Important Note:** Regardless of what mix of plugins you choose, please keep
 in mind that four of the five A11yFirst plugins are replacements for standard
