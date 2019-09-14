@@ -4,7 +4,8 @@ Below is a listing of the contents of the `config.js` file that is used in
 the A11yFirst distribution releases. It is based on a build of CKEditor using
 the Builder tool, as described in the
 [Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder)
-page.
+page, and includes example configuration options for the A11yFirst Heading / Paragraph
+(`a11yheading`) and Character Style (`a11ystylescombo`) plugins.
 
 The latest version of [`config.js`](https://github.com/a11yfirst/distribution/blob/master/custom/config.js)
 can also be found in the `custom` folder of the
