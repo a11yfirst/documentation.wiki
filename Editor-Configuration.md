@@ -2,7 +2,9 @@
 
 The following is the contents of the `config.js` file that is used in
 the A11yFirst distribution releases. It is based on a build of CKEditor
-using the Builder tool, as described in
+using the Builder tool, as described in the
+[Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder)
+page.
 
 ```
 CKEDITOR.editorConfig = function ( config ) {
