@@ -16,11 +16,11 @@ configuration, as outlined in the following table.
 
 | A11yFirst Plugin  | Replaces Standard Plugin       |
 |-------------------|--------------------------------|
-| `a11yheading`     | `format`                       |
 | `a11ystylescombo` | `stylescombo`                  |
-| `a11ylink`        | `link`                         |
-| `a11yimage`       | `image`, `image2`, `easyimage` |
+| `a11yheading`     | `format`                       |
 | `a11yfirsthelp`   | none                           |
+| `a11yimage`       | `image`, `image2`, `easyimage` |
+| `a11ylink`        | `link`                         |
 
 ## CKBuilder step-by-step instructions
 
@@ -36,7 +36,10 @@ configuration, as outlined in the following table.
 | A11yFirst Image               | `a11yimage`       |
 | A11yFirst Link                | `a11ylink`        |
 
-### Step 3. Remove the following 4 plugins — Important!
+### Step 3. Remove the following 4 plugins
+
+**Note:** This step is important for avoiding conflicts between
+plugins with similar functionality.
 
 | Plugin Name         | Code Name        |
 |---------------------|------------------|
