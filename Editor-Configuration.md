@@ -13,7 +13,7 @@ A11yFirst [distribution](https://github.com/a11yfirst/distribution) repository.
 **Important Note:** As explained in
 [Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder),
 it is important that the standard plugins that are replaced by the A11yFirst plugins,
-namely `format`, `image` or `image2` or `easyimage`, `link` and `stylescombo`, are
+namely `format`, `image` (or `image2` or `easyimage`), `link` and `stylescombo`, are
 removed from the configuration to avoid potential configuration conflicts.
 
 ```
