@@ -43,12 +43,12 @@ config.plugins =
     'a11ylink,' +
     'a11ystylescombo,' +
     ...
-;
 ```
 
 Remove any of the following standard plugins, as needed, to avoid conflicts:
 
 ```
+config.removePlugins = 
     'format,' +                // conflicts with a11yheading
     'easyimage,' +             // conflicts with a11yimage
     'image,' +                 // conflicts with a11yimage
