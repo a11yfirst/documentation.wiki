@@ -7,7 +7,7 @@ For each A11yFirst plugin that you install, it is important that you remove the
 corresponding standard plugin(s) from your installation or build configuration, as
 outlined in the following table.
 
-| Plugin Name                   | Code Name         | Replaces Standard Plugin(s)    |
+| Plugin Name                   | Code Name         | Replaces Standard Plugin       |
 |-------------------------------|-------------------|--------------------------------|
 | A11yFirst Character Style     | `a11ystylescombo` | `stylescombo`                  |
 | A11yFirst Heading / Paragraph | `a11yheading`     | `format`                       |
