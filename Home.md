@@ -8,5 +8,5 @@
 
 * #### [Using CKEditor Builder to add the A11yFirst plugins to CKEditor](https://github.com/a11yfirst/documentation/wiki/Using-CKEditor-Builder)
 
-* #### [Configuring the A11yFirst plugins for CKEditor](https://github.com/a11yfirst/documentation/wiki/Editor-Configuration)
+* #### [Configuring the A11yFirst plugins for CKEditor](https://github.com/a11yfirst/documentation/wiki/CKEditor-Configuration)
 
