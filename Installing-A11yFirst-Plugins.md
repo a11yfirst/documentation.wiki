@@ -56,8 +56,8 @@ Remove any of the following standard plugins, as needed, to avoid conflicts:
     image2         // conflicts with a11yimage
 ```
 
-If any of them are already part of your CKEditor build, you can use the
-`config.removePlugins` property. For example:
+If any of the standard plugins listed above are already part of your CKEditor
+build, you can use the `config.removePlugins` property. For example:
 
 ```
     config.removePlugins = 'format';
