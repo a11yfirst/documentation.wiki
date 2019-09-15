@@ -6,7 +6,7 @@ the A11yFirst distribution releases.
 The listing includes:
 
 * Example configuration of the A11yFirst Heading / Paragraph (`a11yheading`) plugin
-* The list of plugins used in the A11yFirst distribution builds
+* The list of plugins used in the [A11yFirst distribution](https://github.com/a11yfirst/distribution) builds
 * Example configuration of the Language plugin
 * Recommended A11yFirst toolbar configuration
 * Example configuration of the Character Style (`a11ystylescombo`) plugin
