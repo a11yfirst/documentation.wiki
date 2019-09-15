@@ -1,9 +1,11 @@
 ## Plugins, code names and avoiding conflicts
 
 It is important to note that four of the five A11yFirst plugins are replacements for
-standard plugins. For each A11yFirst plugin, it is important that you remove any
-corresponding standard plugin(s) from the build configuration, as outlined in the
-following table.
+standard plugins.
+
+For each A11yFirst plugin that you install, it is important that you remove the
+corresponding standard plugin(s) from your installation or build configuration, as
+outlined in the following table.
 
 | Plugin Name                   | Code Name         | Replaces Standard Plugin(s)    |
 |-------------------------------|-------------------|--------------------------------|
@@ -42,6 +44,17 @@ config.plugins =
     'a11ystylescombo,' +
     ...
 ;
+```
+
+Be sure to delete any of the following standard plugins, as needed, to avoid conflicts:
+
+```
+    'easyimage,' +     // conflicts with a11yimage
+    'format,' +        // conflicts with a11yheading
+    'image,' +         // conflicts with a11yimage
+    'image2,' +        // conflicts with a11yimage
+    'link,' +          // conflicts with a11ylink
+    'stylescombo,' +   // conflicts with a11ystylescombo
 ```
 
 For more information on configuring the A11yFirst plugins, including a full example of
