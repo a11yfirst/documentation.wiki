@@ -1,3 +1,18 @@
+## Plugins, code names and avoiding conflicts
+
+It is important to note that four of the five A11yFirst plugins are replacements for
+standard plugins. For each of these A11yFirst plugins, it is important that you remove
+any corresponding standard plugins from the build configuration, as outlined in the
+following table.
+
+| Plugin Name                   | Code Name         | Replaces Standard Plugin       |
+|-------------------------------|-------------------|--------------------------------|
+| A11yFirst Character Style     | `a11ystylescombo` | `stylescombo`                  |
+| A11yFirst Heading / Paragraph | `a11yheading`     | `format`                       |
+| A11yFirst Image               | `a11yimage`       | `image`, `image2`, `easyimage` |
+| A11yFirst Link                | `a11ylink`        | `link`                         |
+| A11yFirst Help                | `a11yfirsthelp`   | none                           |
+
 ## Installation Methods
 
 There are two main methods for installing the A11yFirst plugins:
@@ -17,25 +32,14 @@ Add the code name of the plugin to your `config.js` file:
 ```
 config.plugins =
     ...
+    'a11yfirsthelp,' +
     'a11yheading,' +
+    'a11yimage,' +
+    'a11ylink,' +
+    'a11ystylescombo,' +
     ...
 ;
 ```
-
-## Plugins, code names and avoiding conflicts
-
-**Important Note:** Four of the five A11yFirst plugins are replacements for standard
-plugins. For each of these A11yFirst plugins, it is important that you remove any
-corresponding standard plugins from the build configuration, as outlined in the
-following table.
-
-| Plugin Name                   | Code Name         | Replaces Standard Plugin       |
-|-------------------------------|-------------------|--------------------------------|
-| A11yFirst Character Style     | `a11ystylescombo` | `stylescombo`                  |
-| A11yFirst Heading / Paragraph | `a11yheading`     | `format`                       |
-| A11yFirst Image               | `a11yimage`       | `image`, `image2`, `easyimage` |
-| A11yFirst Link                | `a11ylink`        | `link`                         |
-| A11yFirst Help                | `a11yfirsthelp`   | none                           |
 
 ## Using CKBuilder
 
