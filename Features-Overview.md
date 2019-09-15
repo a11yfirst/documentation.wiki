@@ -18,30 +18,31 @@ authors to better understand accessibility on a feature-by-feature basis.
 
 ### Adds new features via plugins
 
-* Heading / Paragraph (a11yheading)
-  * Only headings that are in sequence are enabled
-  * Heading menu item labels indicate purpose
+#### Heading / Paragraph (a11yheading)
+* Only headings that are in sequence are enabled
+* Heading menu item labels indicate purpose
 
-* A11yFirst Image (a11yimage)
-  * Prompts for Alternative Text
-  * Warns when Alt. Text is more than 100 char. in length
-  * Detects Alt. Text words and phrases such as ‘image of,’ ‘photo of’ et al.
-  * Asks whether a Long Description is needed, and if so, where it will be
-    located in the document
+#### A11yFirst Image (a11yimage)
+* Prompts for Alternative Text
+* Warns when Alt. Text is more than 100 char. in length
+* Detects Alt. Text words and phrases such as ‘image of,’ ‘photo of’ et al.
+* Asks whether a Long Description is needed, and if so, where it will be
+  located in the document
 
-* A11yFirst Link (a11ylink)
-  * Does not allow empty Display Text
-  * Warns when a URL is used as the Display Text
-  * Detects the use of ‘click here,’ ‘more’ et al.
+#### A11yFirst Link (a11ylink)
+* Does not allow empty Display Text
+* Warns when a URL is used as the Display Text
+* Detects the use of ‘click here,’ ‘more’ et al.
 
-* Character Style (a11ystylescombo)
-  * Eliminates block styles
+#### Character Style (a11ystylescombo)
+* Eliminates block styles
 
-* A11yFirst Help (a11yfirsthelp)
-  * Heading / Paragraph
-  * List
-  * Image
-  * Character Style
-  * Link
-  * Getting Started
-  * About A11yFirst
+#### A11yFirst Help (a11yfirsthelp)
+* Heading / Paragraph
+* List
+* Image
+* Character Style
+* Link
+* Getting Started
+* About A11yFirst
+
