@@ -27,7 +27,7 @@ There are two main methods for installing the A11yFirst plugins:
 ## Manual installation
 
 ### Step 1.
-Download the zip file and extract it to your plugins directory.
+Download the zip file and extract it to your `plugins` directory.
 
 ### Step 2.
 Add the code name of the plugin to your `config.js` file:
