@@ -13,8 +13,8 @@ following table.
 | A11yFirst Link                | `a11ylink`        | `link`                         |
 | A11yFirst Help                | `a11yfirsthelp`   | none                           |
 
-Failure to observe these replacement schemes will result in conflicts and unexpected
-behaviors in editor functionality.
+Failure to observe these replacement requirements will result in conflicts and
+unexpected behaviors in editor functionality.
 
 ## Installation Methods
 
