@@ -74,7 +74,7 @@ a `config.js` file, please see the
 [Configuring CKEditor](https://github.com/a11yfirst/documentation/wiki/Configuring-CKEditor)
 page.
 
-## Using CKBuilder
+## Using the Builder tool
 
 Alternatively, you can use the
 [CKEditor Builder](https://ckeditor.com/cke4/builder)
