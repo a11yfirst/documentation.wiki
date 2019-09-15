@@ -9,6 +9,7 @@ outlined below represents a middle ground that starts with the Standard preset,
 and then adds the five A11yFirst plugins along with some additional standard
 plugins that we have found to be a good fit.
 
+<!---
 **Important Note:** Regardless of what mix of plugins you choose, please keep
 in mind that four of the five A11yFirst plugins are replacements for standard
 plugins. It is important that you remove those plugins from the build
@@ -21,6 +22,7 @@ configuration, as outlined in the following table.
 | `a11yfirsthelp`   | none                           |
 | `a11yimage`       | `image`, `image2`, `easyimage` |
 | `a11ylink`        | `link`                         |
+--->
 
 ## CKBuilder step-by-step instructions
 
