@@ -9,7 +9,7 @@ The listing includes:
 * The list of plugins used in the [A11yFirst distribution](https://github.com/a11yfirst/distribution) builds
 * Example configuration of the Language plugin
 * Recommended A11yFirst toolbar configuration
-* Example configuration of the Character Style plugin (`a11ystylescombo`)
+* Example configuration of the A11yFirst Character Style plugin (`a11ystylescombo`)
 
 ### About the recommended toolbar configuration
 
