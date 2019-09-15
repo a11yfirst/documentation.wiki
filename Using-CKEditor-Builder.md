@@ -25,7 +25,7 @@ configuration, as outlined in the following table.
 | `a11ylink`        | `link`                         |
 --->
 
-## CKBuilder step-by-step instructions
+## CKEditor Builder step-by-step instructions
 
 ### Step 1. Choose the Standard preset
 
