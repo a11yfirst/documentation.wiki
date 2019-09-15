@@ -84,5 +84,5 @@ plugins with similar functionality.
 
 ### Step 8. Configure the editor
 
-The [Editor Configuration](https://github.com/a11yfirst/documentation/wiki/Editor-Configuration)
+The [Configuring CKEditor](https://github.com/a11yfirst/documentation/wiki/Configuring-CKEditor)
 page provides a sample `config.js` file for CKEditor that is used in A11yFirst distributions.
