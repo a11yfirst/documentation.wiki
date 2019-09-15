@@ -45,7 +45,8 @@ config.plugins =
     ...
 ```
 
-Remove any of the following standard plugins, as needed, to avoid conflicts:
+Remove any of the following standard plugins, as needed, to avoid conflicts,
+either by removing them from `config.plugins` or using `config.removePlugins`:
 
 ```
 config.removePlugins = 'format';         // conflicts with a11yheading
