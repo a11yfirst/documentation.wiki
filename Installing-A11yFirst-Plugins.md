@@ -57,7 +57,7 @@ config.removePlugins = 'image2';         // conflicts with a11yimage
 config.removePlugins = 'easyimage';      // conflicts with a11yimage
 ```
 
-Example of removing multiple standard plugins that conflict with A11yFirst plugins:
+Example of removing multiple plugins using `config.removePlugins`:
 
 ```
 config.removePlugins = 'format,image,link,stylescombo';
