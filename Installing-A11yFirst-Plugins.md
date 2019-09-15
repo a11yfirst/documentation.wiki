@@ -58,6 +58,7 @@ config.extraPlugins =
     ...
 ```
 
+### Step 3.
 Remove any of the following standard plugins, as needed, to avoid conflicts:
 
 ```
@@ -82,6 +83,7 @@ Multiple plugins can be removed as follows:
 config.removePlugins = 'format,image,link,stylescombo';
 ```
 
+### Step 4.
 Please note that each of the A11yFirst plugins requires that one or more standard
 plugins also be installed. The following table summarizes these dependencies.
 
