@@ -51,13 +51,12 @@ Remove any of the following standard plugins, as needed, to avoid conflicts:
     format         // conflicts with a11yheading
     link           // conflicts with a11ylink
     stylescombo    // conflicts with a11ystylescombo
-
     easyimage      // conflicts with a11yimage
     image          // conflicts with a11yimage
     image2         // conflicts with a11yimage
 ```
 
-If any of them are already part of you CKEditor build, you can use the
+If any of them are already part of your CKEditor build, you can use the
 `config.removePlugins` property. For example:
 
 ```
