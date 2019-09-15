@@ -59,7 +59,7 @@ Remove any of the following standard plugins, as needed, to avoid conflicts:
 
 For more information on configuring the A11yFirst plugins, including a full example of
 a `config.js` file, please see the
-[Editor Configuration](https://github.com/a11yfirst/documentation/wiki/Editor-Configuration)
+[Configuring CKEditor](https://github.com/a11yfirst/documentation/wiki/Configuring-CKEditor)
 page.
 
 ## Using CKBuilder
@@ -70,5 +70,5 @@ tool to create a customized build that includes the Heading / Paragraph
 plugin along with the entire suite of A11yFirst plugins.
 
 Please see the
-[Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder)
+[Using CKEditor Builder](https://github.com/a11yfirst/documentation/wiki/Using-CKEditor-Builder)
 page for more information.
