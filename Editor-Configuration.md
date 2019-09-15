@@ -38,6 +38,8 @@ plugins, namely `format`, `image`, `image2`, `easyimage`, `link` and `stylescomb
 are removed from the configuration to avoid potential configuration conflicts.
 --->
 
+### Listing of `config.js`
+
 ```
 CKEDITOR.editorConfig = function ( config ) {
   config.height = 480;
