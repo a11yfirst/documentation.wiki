@@ -78,7 +78,8 @@ page.
 
 Alternatively, you can use the
 [CKEditor Builder](https://ckeditor.com/cke4/builder)
-tool to create a customized build that includes the entire suite of A11yFirst plugins.
+tool to create a customized build that includes the entire suite of A11yFirst plugins and
+omits any conflicting standard plugins.
 
 Please see the
 [Using CKEditor Builder](https://github.com/a11yfirst/documentation/wiki/Using-CKEditor-Builder)
