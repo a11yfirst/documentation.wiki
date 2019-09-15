@@ -82,6 +82,19 @@ Multiple plugins can be removed as follows:
 config.removePlugins = 'format,image,link,stylescombo';
 ```
 
+Please note that the A11yFirst plugins require other plugins to be installed. If
+these dependencies are not included in your build, you will need to add them as
+well. The following table summarizes these dependencies.
+
+| Plugin Name                   | Code Name         | Requires                 |
+|-------------------------------|-------------------|--------------------------|
+| A11yFirst Character Style     | `a11ystylescombo` | `removeformat,richcombo` |
+| A11yFirst Heading / Paragraph | `a11yheading`     | `menubutton`             |
+| A11yFirst Image               | `a11yimage`       | `dialog,widget`          |
+| A11yFirst Link                | `a11ylink`        | `dialog,fakeobjects`     |
+| A11yFirst Help                | `a11yfirsthelp`   | `richcombo`              |
+
+
 For more information on configuring the A11yFirst plugins, including a full example of
 a `config.js` file, please see the
 [Configuring CKEditor](https://github.com/a11yfirst/documentation/wiki/Configuring-CKEditor)
