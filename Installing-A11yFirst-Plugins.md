@@ -22,11 +22,24 @@ unexpected behaviors in editor functionality.
 
 There are two main methods for installing the A11yFirst plugins:
 
+1. Using the Builder tool
+
 1. Manual installation
 
-2. Using the Builder tool
+## Using the Builder tool
+
+The recommended method for adding the A11yFirst plugins to CKEditor involves using the
+[CKEditor Builder](https://ckeditor.com/cke4/builder)
+tool to create a customized build. 
+
+Please see the
+[Using CKEditor Builder](https://github.com/a11yfirst/documentation/wiki/Using-CKEditor-Builder)
+page in this wiki for more information.
 
 ## Manual installation
+
+If you need to add the A11yFirst plugins to a development build of CKEditor, you may need
+to choose the manual installation method.
 
 ### Step 1.
 Download the zip file and extract it to your `plugins` directory.
@@ -73,14 +86,3 @@ For more information on configuring the A11yFirst plugins, including a full exam
 a `config.js` file, please see the
 [Configuring CKEditor](https://github.com/a11yfirst/documentation/wiki/Configuring-CKEditor)
 page.
-
-## Using the Builder tool
-
-Alternatively, you can use the
-[CKEditor Builder](https://ckeditor.com/cke4/builder)
-tool to create a customized build that includes the entire suite of A11yFirst plugins and
-omits any conflicting standard plugins.
-
-Please see the
-[Using CKEditor Builder](https://github.com/a11yfirst/documentation/wiki/Using-CKEditor-Builder)
-page for more information.
