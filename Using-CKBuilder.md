@@ -76,7 +76,8 @@ plugins with similar functionality.
 
 ### Step 6. Finalize by choosing skin and language
 
-We recommend using the default skin: `moono-lisa`
+* We recommend using the default skin: `moono-lisa`
+* Currently, `English` is the only language available for the A11yFirst plugins
 
 ### Step 7. Download the build
 
