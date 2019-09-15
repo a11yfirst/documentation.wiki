@@ -44,6 +44,11 @@ config.plugins =
 ;
 ```
 
+There is more information on configuring the A11yFirst plugins, including a full example of
+a `config.js` file, in the
+[Editor Configuration](https://github.com/a11yfirst/documentation/wiki/Editor-Configuration)
+page.
+
 ## Using CKBuilder
 
 Alternatively, you can use the
