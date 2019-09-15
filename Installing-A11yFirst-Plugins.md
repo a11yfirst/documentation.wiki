@@ -32,7 +32,7 @@ There are two main methods for installing the A11yFirst plugins:
 Download the zip file and extract it to your `plugins` directory.
 
 ### Step 2.
-Add the code name of the plugin to your `config.js` file:
+Add the code name of the plugin to `config.plugins` in your `config.js` file:
 
 ```
 config.plugins =
@@ -46,12 +46,11 @@ config.plugins =
 ;
 ```
 
-Remove from `config.plugins` any of the following standard plugins, as needed,
-to avoid conflicts:
+Remove any of the following standard plugins, as needed, to avoid conflicts:
 
 ```
-    'easyimage,' +             // conflicts with a11yimage
     'format,' +                // conflicts with a11yheading
+    'easyimage,' +             // conflicts with a11yimage
     'image,' +                 // conflicts with a11yimage
     'image2,' +                // conflicts with a11yimage
     'link,' +                  // conflicts with a11ylink
