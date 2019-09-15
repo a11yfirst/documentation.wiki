@@ -1,7 +1,7 @@
 ## Recommended A11yFirst Configuration
 
-Below is a listing of the contents of the `config.js` file that is used in
-the A11yFirst distribution releases.
+Below is a listing of the contents of the `config.js` file that is used in the
+[A11yFirst distribution](https://github.com/a11yfirst/distribution) releases.
 
 The listing includes:
 
