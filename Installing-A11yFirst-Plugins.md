@@ -5,7 +5,7 @@ standard plugins. For each of these A11yFirst plugins, it is important that you 
 any corresponding standard plugins from the build configuration, as outlined in the
 following table.
 
-| Plugin Name                   | Code Name         | Replaces Standard Plugin       |
+| Plugin Name                   | Code Name         | Replaces Standard Plugin(s)    |
 |-------------------------------|-------------------|--------------------------------|
 | A11yFirst Character Style     | `a11ystylescombo` | `stylescombo`                  |
 | A11yFirst Heading / Paragraph | `a11yheading`     | `format`                       |
@@ -46,6 +46,8 @@ config.plugins =
 Alternatively, you can use the
 [CKEditor Builder](https://ckeditor.com/cke4/builder)
 tool to create a customized build that includes the Heading / Paragraph
-plugin along with the entire suite of A11yFirst plugins. Please see the
+plugin along with the entire suite of A11yFirst plugins.
+
+Please see the
 [Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder)
 page for more information.
