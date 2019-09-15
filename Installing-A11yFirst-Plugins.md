@@ -46,7 +46,7 @@ config.plugins =
 ;
 ```
 
-Be sure to remove any of the following standard plugins, as needed, to avoid conflicts:
+Remove any of the following standard plugins, as needed, to avoid conflicts:
 
 ```
     'easyimage,' +     // conflicts with a11yimage
