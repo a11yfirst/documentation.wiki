@@ -1,8 +1,9 @@
 ## Instructions for adding A11yfirst plugins to CKEditor
 
-The following steps outline how to use CKBuilder to produce a recommended
-CKEditor build that includes the A11yFirst plugins. The mix of plugins that
-are added and removed is based on the A11yFirst distribution builds.
+The following steps outline how to use the CKEditor
+[Builder](https://ckeditor.com/cke4/builder) tool to produce a build that
+includes the A11yFirst plugins. The mix of plugins that are added and removed
+is based on the A11yFirst distribution builds.
 
 There are other mixes of plugins that you may prefer. However, the configuration
 outlined below represents a middle ground that starts with the Standard preset,
