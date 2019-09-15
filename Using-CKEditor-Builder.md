@@ -1,4 +1,4 @@
-## Instructions for adding A11yfirst plugins to CKEditor
+## Instructions for adding A11yFirst plugins to CKEditor
 
 The following steps outline how to use the
 [CKEditor Builder](https://ckeditor.com/cke4/builder) tool to produce a build that
