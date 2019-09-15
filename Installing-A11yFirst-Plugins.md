@@ -4,7 +4,7 @@ It is important to note that four of the five A11yFirst plugins are replacements
 standard plugins.
 
 For each A11yFirst plugin that you install, it is important that you remove the
-corresponding standard plugin(s) from your installation or build configuration, as
+corresponding standard plugin from your installation or build configuration, as
 outlined in the following table.
 
 | Plugin Name                   | Code Name         | Replaces Standard Plugin       |
