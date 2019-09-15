@@ -48,15 +48,18 @@ config.plugins =
 Remove any of the following standard plugins, as needed, to avoid conflicts:
 
 ```
-config.removePlugins =
-    ...
-    'format,' +                // conflicts with a11yheading
-    'easyimage,' +             // conflicts with a11yimage
-    'image,' +                 // conflicts with a11yimage
-    'image2,' +                // conflicts with a11yimage
-    'link,' +                  // conflicts with a11ylink
-    'stylescombo,' +           // conflicts with a11ystylescombo
-    ...
+config.removePlugins = 'format';         // conflicts with a11yheading
+config.removePlugins = 'link';           // conflicts with a11ylink
+config.removePlugins = 'stylescombo';    // conflicts with a11ystylescombo
+config.removePlugins = 'image';          // conflicts with a11yimage
+config.removePlugins = 'image2';         // conflicts with a11yimage
+config.removePlugins = 'easyimage';      // conflicts with a11yimage
+```
+
+Example of removing multiple standard plugins that conflict with A11yFirst plugins:
+
+```
+config.removePlugins = 'format,image,link,stylescombo';
 ```
 
 For more information on configuring the A11yFirst plugins, including a full example of
