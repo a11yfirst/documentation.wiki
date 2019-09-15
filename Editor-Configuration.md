@@ -30,11 +30,13 @@ are:
 | A11yFirst Link                | `Link`          |
 | A11yFirst Help                | `A11yFirstHelp` |
 
+<!---
 **Important Note:** As explained in
 [Installing A11yFirst Plugins](https://github.com/a11yfirst/documentation/wiki/Installing-A11yFirst-Plugins),
 it is important that the standard plugins that are replaced by the A11yFirst
 plugins, namely `format`, `image`, `image2`, `easyimage`, `link` and `stylescombo`,
 are removed from the configuration to avoid potential configuration conflicts.
+--->
 
 ```
 CKEDITOR.editorConfig = function ( config ) {
