@@ -1,15 +1,15 @@
 ## Recommended A11yFirst Configuration
 
 Below is a listing of the contents of the `config.js` file that is used in
-the A11yFirst distribution releases. It is based on a build of CKEditor using
-the Builder tool, as described in the
-[Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder)
-page, and includes example configuration options for the A11yFirst Heading / Paragraph
-(`a11yheading`) and Character Style (`a11ystylescombo`) plugins.
+the A11yFirst distribution releases.
 
-The [`config.js`](https://github.com/a11yfirst/distribution/blob/master/custom/config.js)
-file can also be found in the `custom` folder of the A11yFirst
-[distribution](https://github.com/a11yfirst/distribution) repository.
+The listing includes:
+
+* Example configuration of the A11yFirst Heading / Paragraph (`a11yheading`) plugin
+* The list of plugins used in the A11yFirst distribution builds
+* Example configuration of the Language plugin
+* Recommended A11yFirst toolbar configuration
+* Example configuration of the Character Style (`a11ystylescombo`) plugin
 
 ### About the recommended toolbar configuration
 
@@ -39,6 +39,10 @@ are removed from the configuration to avoid potential configuration conflicts.
 --->
 
 ### Listing of `config.js`
+
+The [`config.js`](https://github.com/a11yfirst/distribution/blob/master/custom/config.js)
+file can also be found in the `custom` folder of the A11yFirst
+[distribution](https://github.com/a11yfirst/distribution) repository.
 
 ```
 CKEDITOR.editorConfig = function ( config ) {
