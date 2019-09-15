@@ -45,19 +45,26 @@ config.plugins =
     ...
 ```
 
-Remove any of the following standard plugins, as needed, to avoid conflicts,
-either by removing them from `config.plugins` or using `config.removePlugins`:
+Remove any of the following standard plugins, as needed, to avoid conflicts:
 
 ```
-config.removePlugins = 'format';         // conflicts with a11yheading
-config.removePlugins = 'link';           // conflicts with a11ylink
-config.removePlugins = 'stylescombo';    // conflicts with a11ystylescombo
-config.removePlugins = 'image';          // conflicts with a11yimage
-config.removePlugins = 'image2';         // conflicts with a11yimage
-config.removePlugins = 'easyimage';      // conflicts with a11yimage
+    format         // conflicts with a11yheading
+    link           // conflicts with a11ylink
+    stylescombo    // conflicts with a11ystylescombo
+
+    easyimage      // conflicts with a11yimage
+    image          // conflicts with a11yimage
+    image2         // conflicts with a11yimage
 ```
 
-Example of removing multiple plugins using `config.removePlugins`:
+If any of them are already part of you CKEditor build, you can use the
+`config.removePlugins` property. For example:
+
+```
+    config.removePlugins = 'format';
+```
+
+Multiple plugins can be removed as follows:
 
 ```
 config.removePlugins = 'format,image,link,stylescombo';
