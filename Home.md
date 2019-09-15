@@ -2,7 +2,7 @@
 
 ### Table of Contents
 
-* #### [Features overview of A11yFirst for CKEditor](https://github.com/a11yfirst/documentation/wiki/Features-Overview)
+* #### [Features Overview: A11yFirst for CKEditor](https://github.com/a11yfirst/documentation/wiki/Features-Overview)
 
 * #### [Installing the A11yFirst plugins](https://github.com/a11yfirst/documentation/wiki/Installing-A11yFirst-Plugins)
 
