@@ -24,7 +24,7 @@ There are two main methods for installing the A11yFirst plugins:
 
 1. Manual installation
 
-2. Using CKBuilder
+2. Using the Builder tool
 
 ## Manual installation
 
