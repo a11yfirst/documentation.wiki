@@ -49,12 +49,12 @@ config.plugins =
 Remove any of the following standard plugins, as needed, to avoid conflicts:
 
 ```
-    'easyimage,' +     // conflicts with a11yimage
-    'format,' +        // conflicts with a11yheading
-    'image,' +         // conflicts with a11yimage
-    'image2,' +        // conflicts with a11yimage
-    'link,' +          // conflicts with a11ylink
-    'stylescombo,' +   // conflicts with a11ystylescombo
+    'easyimage,' +             // conflicts with a11yimage
+    'format,' +                // conflicts with a11yheading
+    'image,' +                 // conflicts with a11yimage
+    'image2,' +                // conflicts with a11yimage
+    'link,' +                  // conflicts with a11ylink
+    'stylescombo,' +           // conflicts with a11ystylescombo
 ```
 
 For more information on configuring the A11yFirst plugins, including a full example of
