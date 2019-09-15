@@ -32,10 +32,10 @@ There are two main methods for installing the A11yFirst plugins:
 Download the zip file and extract it to your `plugins` directory.
 
 ### Step 2.
-Add the code name of the plugin to `config.plugins` in your `config.js` file:
+Add the code name of the plugin to `config.extraPlugins` in your `config.js` file:
 
 ```
-config.plugins =
+config.extraPlugins =
     ...
     'a11yfirsthelp,' +
     'a11yheading,' +
