@@ -19,7 +19,7 @@ A demonstation of the recommended toolbar configuration that is specified below
 is available on the [A11yFirst Demo](https://go.illinois.edu/a11yfirst) page.
 
 **Important Note:** As explained in
-[Using CKBuilder](https://github.com/a11yfirst/documentation/wiki/Using-CKBuilder),
+[Installing A11yFirst Plugins](https://github.com/a11yfirst/documentation/wiki/Installing-A11yFirst-Plugins),
 it is important that the standard plugins that are replaced by the A11yFirst plugins,
 namely `format`, `image` (or `image2` or `easyimage`), `link` and `stylescombo`, are
 removed from the configuration to avoid potential configuration conflicts.
