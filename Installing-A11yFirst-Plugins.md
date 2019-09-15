@@ -60,7 +60,7 @@ If any of the standard plugins listed above are already part of your CKEditor
 build, you can use the `config.removePlugins` property. For example:
 
 ```
-    config.removePlugins = 'format';
+config.removePlugins = 'format';
 ```
 
 Multiple plugins can be removed as follows:
