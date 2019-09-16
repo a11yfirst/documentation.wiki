@@ -18,26 +18,26 @@ authors to better understand accessibility on a feature-by-feature basis.
 
 ### Adds new features via plugins
 
-#### Heading / Paragraph (a11yheading)
+#### A11yFirst Heading / Paragraph `( a11yheading )`
 * Only headings that are in sequence are enabled
 * Heading menu item labels indicate purpose
 
-#### A11yFirst Image (a11yimage)
+#### A11yFirst Image `( a11yimage )`
 * Prompts for Alternative Text
 * Warns when Alt. Text is more than 100 char. in length
 * Detects Alt. Text words and phrases such as ‘image of,’ ‘photo of’ et al.
 * Asks whether a Long Description is needed, and if so, where it will be
   located in the document
 
-#### A11yFirst Link (a11ylink)
+#### A11yFirst Link `( a11ylink )`
 * Does not allow empty Display Text
 * Warns when a URL is used as the Display Text
 * Detects the use of ‘click here,’ ‘more’ et al.
 
-#### Character Style (a11ystylescombo)
+#### A11yFirst Character Style `( a11ystylescombo )`
 * Eliminates block styles
 
-#### A11yFirst Help (a11yfirsthelp)
+#### A11yFirst Help `( a11yfirsthelp )`
 * Heading / Paragraph
 * List
 * Image
@@ -45,4 +45,3 @@ authors to better understand accessibility on a feature-by-feature basis.
 * Link
 * Getting Started
 * About A11yFirst
-
