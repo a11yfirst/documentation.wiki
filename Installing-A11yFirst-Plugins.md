@@ -91,7 +91,7 @@ plugins also be installed. The following table summarizes these dependencies.
 |-------------------------------|-------------------|---------------------------|
 | A11yFirst Character Style     | `a11ystylescombo` | `removeformat, richcombo` |
 | A11yFirst Heading / Paragraph | `a11yheading`     | `menubutton`              |
-| A11yFirst Image               | `a11yimage`       | `dialog,widget`           |
+| A11yFirst Image               | `a11yimage`       | `dialog, widget`          |
 | A11yFirst Link                | `a11ylink`        | `dialog, fakeobjects`     |
 | A11yFirst Help                | `a11yfirsthelp`   | `richcombo`               |
 
